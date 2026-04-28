@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981015297055",
+    "project_id": "bookeat-67c6f",
+    "storage_bucket": "bookeat-67c6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981015297055:android:ae5fba01950fa2b997a92a",
+        "android_client_info": {
+          "package_name": "com.example.book_eat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLkOhB2_zajtIeV5jh5LdSPKerLYMRPaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
